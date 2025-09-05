@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+<link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Website Navbar</title>
+    <script src="https://kit.fontawesome.com/7730da8218.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="nav-container">
+        <nav class="navbar">
+            <h1 id="navbar-logo">Kritika Verma</h1>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-links">About Me</a></li>
+                <li><a href="resume.html" class="nav-links">My Resume</a></li>
+                <li><a href="projects.html" class="nav-links">Projects</a></li>
+                <li><a href="contact.html" class="nav-links">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div id = "about">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="img/aboutme.JPG">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>Hi! My name is Kritika Verma and I recently graduated with my
+                    Bachelor's degree in Computer Science (with a minor in Logic)!
+                    My passion lies at the intersection of technology and innovation, 
+                    and I'm actively seeking oppportunites to make a meaningful impact
+                    in the tech inductry. Technology for me, is not just a field of study, it's a dynamic
+                    realm where creativity and logic intersect to shape the future. 
+                    I have an interest in various tech fields including program management, software 
+                    engineering, cybersecuirty, and artifical intelligence.  
+                    I am always open to networking and exploring opportunities
+                    to collaborate. If you're looking for a motivated and 
+                    adaptable junior with a passion for technology, I'd love to 
+                    connect with you.  Looking forward to the exiting journey ahead 
+                    and the chance to contribute to the ever-evolving landscape of 
+                    teachnology.
+                    </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li> <span> Technical Associate Intern </span> <br> Project Management, Selenium/Splunk, Azure DevOps, Collaboration, Leadership </li>
+                            <li> <span> Undergradate Research Assistant at SYNE, Syracuse University </span> <br> Network and Socket Programming, Prompt Engineering, LLM refining</li>
+                            <li> <span> Academic Excellence Facilitator (AEW) for Pre-calculus, Calc I and II (TA)</span> <br> Teaching, Leadership, Time management, Math</li>
+                            <li> <span> Research Assistant at IUPUI (NSF REU)</span> <br> CBAC, LSSS, Cryptography, Collaboration</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li> <span> Jun 2024 - Aug 2024 </span> <br> Technical Associate Intern at Equitable </li>
+                            <li> <span> Nov 2023 - May 2024 </span> <br> Undergraduate Research Assistant at SYNE, Syracuse University </li>
+                            <li> <span> Jun 2022 - Aug 2022 </span> <br> Research Assistant at IUPUI (NSF REU) </li>
+                            <li> <span> Aug 2022 - May 2025 </span> <br> Academic Excellence Facilitator (AEW) for Pre-calculus, Calc I and II (TA) </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li> <span> 2025 </span> <br> Syracuse University, College of Engineering and Computer Science</li>
+                            <li> <span> 2021 </span> <br> Harvard Summer School </li>
+                            <li> <span> 2021 </span> <br> Ithaca Senior High School </li>
+                        </ul>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+<!-- --------------services------------- -->
+<!-- <div id = "services">
+    <div class = "container">
+        <h1 class = "sub-title"> My Services</h1>
+        <div class = "services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit ame, consectetur adipiscing elit.
+                    Sed nulla nibh, tincidunt sit amet spaien quis.
+                </p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2>UI/UX Design</h2>
+                <p>Lorem ipsum dolor sit ame, consectetur adipiscing elit.
+                    Sed nulla nibh, tincidunt sit amet spaien quis.
+                </p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>App Design</h2>
+                <p>Lorem ipsum dolor sit ame, consectetur adipiscing elit.
+                    Sed nulla nibh, tincidunt sit amet spaien quis.
+                </p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div> -->
+<!-- ------------portfolio -------------->
+<!-- <div id="portfolio">
+    <div class="continer">
+        <h1 class = "sub-title"> My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="img/iupui.png" alt="">
+                <div class="layer">
+                    <h3>Brief Survey Paper</h3>
+                    <p>Co-authored a survey paper to compare 3 Cryptographic Access 
+                        Control Systems, their methods, and combine their 
+                        strengths to make a more efficient model. </p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div> -->
+
+<!-- ------------contact ------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-regular fa-envelope"></i>krverma@syr.edu</p>
+                <p><i class="fa-solid fa-phone"></i>(607)-280-0423</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/kritikaaa.v/"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://github.com/krverma107"><i class="fa-brands fa-github"></i></i></a>
+                </div>
+                <a href="img/09052025.docx.pdf" download class="btn2">Download Resume</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright © Kritika. Made with <i class="fa-regular fa-heart"></i>.</p>
+    </div>
+</div>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+
+</body>
+</html>
